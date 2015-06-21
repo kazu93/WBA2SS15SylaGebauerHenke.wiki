@@ -64,3 +64,87 @@ Die beiden erkundigen sich nun ob es möglich ist in einer Gruppe, mit einem erf
 
 Die Familie Meier befindet sich in einem Nationalpark, als ihr jüngster Sohn plötzlich umknickt und nicht weiter laufen kann.
 Als Herr Meier auf der Website des Parks nach einer Möglichkeit sucht ärztliche Hilfe oder zumindest einen Ranger zu kontaktieren wird er jedoch nicht fündig.
+
+## Use cases
+
+### Use case: einer Gruppe beitreten
+
+**Actor:** User 
+
+**Precondition:** muss im System angemeldet sein, mindestens eine Gruppe mit einem freien Platz muss vorhanden sein
+
+**Main flow:**
+1.	User trägt sich in Gruppe ein
+2.	User erhält Bestätigung das Eintritt erfolgreich
+
+**Post condition:** die Eintragung war erfolgreich
+
+**Exceptional flow:**
+1.	A: User benötigt zu viel Zeit für die Anmeldung, maximale Gruppengröße ist dann schon erreicht. User erhält Benachrichtigung das Vorgang nicht erfolgreich war
+
+**Post condition:** Eintragung war nicht erfolgreich
+
+**End:** einer Gruppe beitreten
+
+
+### Use case: Gruppe filtern
+
+**Actor:** User
+
+**Precondition:** User muss angemeldet sein AND mind. eine Gruppe muss vorhanden sein, in der freie Plätze verfügbar sind
+
+**Main flow:**
+1.	User wählt eine Aktivität aus
+2.	User kann diese filtern nach: Schwierigkeitsgrad, Datum, Dauer, verfügbare Plätze
+
+**Postcondition:** Gruppe wurde gefiltert
+
+**Exceptional flow:**
+1.a: User verwendet keine weiteren Filter
+
+**Postcondition:** alle Gruppen zu der Aktivität werden angezeigt 
+
+**End:** Gruppe filtern
+
+
+### Use case: Ranger kontaktieren
+
+**Actor:** User, Ranger
+
+**Precondition:** User muss angemeldet sein AND Ranger erreichbar
+
+**Main flow:**
+1.	User füllt Formular aus (Pflichtfelder: Standort, Betreff (z.B. Notfall, Events))
+
+**Postcondition:** Ranger wird kontaktiert, Formular ist versendet 
+
+**Exceptional flow:**
+1.	a: User füllt nicht alle Pflichtfelder aus
+1.      b: Internetverbindung bricht ab
+
+**Postcondition:** Formular kann nicht abgeschickt werden
+
+**End:** Ranger kontaktieren
+
+
+### Use case: Profi legt Gruppe an
+
+**Actor:** User (Profi)
+
+**Precondition:** User muss als Profi angemeldet sein
+
+**Main flow:**
+1.	Profi erstellt Gruppe mit allen Pflichtangaben (Route, Uhrzeit, Treffpunkt, maximale Gruppengröße, Dauer)
+2.	Admin überprüft Daten 
+3.	Admin gibt Gruppe frei
+
+**Postcondition:** Gruppe wurde erfolgreich erstellt
+
+**Exceptional flow:**
+1.	a: Profi füllt nicht alle Pflichtangaben aus
+2.	a:  Admin stellt fehlerhafte Eingabe fest (Semantik)
+3.	b: Admin stellt Termin- oder Routenkollision fest
+
+**Postcondition:** Gruppe wurde nicht freigegeben
+
+**End:** Profi legt Gruppe an
