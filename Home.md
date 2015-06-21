@@ -107,26 +107,6 @@ Als Herr Meier auf der Website des Parks nach einer Möglichkeit sucht ärztlich
 **End:** Gruppe filtern
 
 
-### Use case: Ranger kontaktieren
-
-**Actor:** User, Ranger
-
-**Precondition:** User muss angemeldet sein AND Ranger erreichbar
-
-**Main flow:**
-1.	User füllt Formular aus (Pflichtfelder: Standort, Betreff (z.B. Notfall, Events))
-
-**Postcondition:** Ranger wird kontaktiert, Formular ist versendet 
-
-**Exceptional flow:**
-1.	a: User füllt nicht alle Pflichtfelder aus
-1.      b: Internetverbindung bricht ab
-
-**Postcondition:** Formular kann nicht abgeschickt werden
-
-**End:** Ranger kontaktieren
-
-
 ### Use case: Profi legt Gruppe an
 
 **Actor:** User (Profi)
