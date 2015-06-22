@@ -54,8 +54,6 @@ Außerdem kann der Nutzer aktuelle Events und Gefahren abrufen sowie selbst erst
 
 ## Szenarien
 
-Eva (35) verbringt ihren Urlaub gerne in der Natur. Am liebsten wandert sie mit einer Freundin entlang der vorgegebenen Routen durch den Wald. Jedoch gab es schon die ein oder andere Situation in der sie sich nicht sicher waren, ob sie sich auf dem richtigen Weg befinden. Einmal lag dort ein umgestürzter Baum auf dem Weg. So waren sie gezwungen eine andere unbekannte Strecke zu wählen und leider konnten Sie auch niemand weiteren warnen, da sie nicht wussten an wen sie sich in diesen Fall wenden sollten. 
-
 Peter (28) klettert seit seiner Kindheit leidenschaftlich gerne und beherrscht alle Kletter- und Sicherungstechniken.
 Seine freien Tage verbringt er gerne in Nationalparks und möchte dort gerne sein Wissen an andere Leute weitergeben.
 Er wünscht sich eine Möglichkeit mit diesen Personen in Kontakt zu treten und ihnen sein Angebot vorzuschlagen.
@@ -65,8 +63,13 @@ Sie haben gehört, dass es dort sehr viele Kletter-Möglichkeiten gibt, die sie 
 Jedoch sind sie unerfahren in diesem Gebiet und trauen sich nicht alleine Klettern zu gehen. 
 Die beiden erkundigen sich nun ob es möglich ist in einer Gruppe, mit einem erfahrenen Kletterer klettern zu gehen.
 
-Die Familie Meier befindet sich in einem Nationalpark, als ihr jüngster Sohn plötzlich umknickt und nicht weiter laufen kann.
-Als Herr Meier auf der Website des Parks nach einer Möglichkeit sucht ärztliche Hilfe oder zumindest einen Ranger zu kontaktieren wird er jedoch nicht fündig.
+Laura (42) möchte gerne ihren nächsten Wanderurlaub planen. Sie besucht den Grand Canyon Nationalpark am 26.06.2015. Da sie noch nie in einem Nationalpark gewandert ist, möchte sie nicht alleine gehen, da sie Angst vor möglichen Gefahren hat und befürchtet sich zu verlaufen.  Um ihren konkreten Vorstellungen gerecht zu werden, wäre ein Suchfilter hilfreich, wo sie nach diesen Kriterien explizit suchen kann.
+
+_Die Familie Meier befindet sich in einem Nationalpark, als ihr jüngster Sohn plötzlich umknickt und nicht weiter laufen kann._
+_Als Herr Meier auf der Website des Parks nach einer Möglichkeit sucht ärztliche Hilfe oder zumindest einen Ranger zu kontaktieren wird er jedoch nicht fündig._
+
+_Eva (35) verbringt ihren Urlaub gerne in der Natur. Am liebsten wandert sie mit einer Freundin entlang der vorgegebenen Routen durch den Wald. Jedoch gab es schon die ein oder andere Situation in der sie sich nicht sicher waren, ob sie sich auf dem richtigen Weg befinden. Einmal lag dort ein umgestürzter Baum auf dem Weg. So waren sie gezwungen eine andere unbekannte Strecke zu wählen und leider konnten Sie auch niemand weiteren warnen, da sie nicht wussten an wen sie sich in diesen Fall wenden sollten._
+
 
 ## Use cases
 
