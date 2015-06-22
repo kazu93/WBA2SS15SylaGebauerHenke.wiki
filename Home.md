@@ -44,11 +44,13 @@ Außerdem kann der Nutzer aktuelle Events und Gefahren abrufen sowie selbst erst
 ***Interaktionen (Dienstnutzer)***
 
 * Gruppen für gemeinsame Aktivitäten suchen
-* Filtern nach Aktivität, aktuellste zuerst anzeigen, nach bestimmtem Datum, freie Plätze, Schwierigkeitsgrad, Dauer
+* Filtern nach Aktivität, Nationalpark, nach bestimmtem Datum, freie Plätze, Schwierigkeitsgrad, Dauer, aktuellste Aktivitäten / Aktivitäten in der Umgebung zuerst anzeigen
 * Dienstleistungen buchen/anbieten (klettern, wandern, Kanufahren)
-* Kontakt zu Ranger
-* Neuigkeiten: Gefahren, Wetter, Events
-* Reisetagebuch mit Bewertungen
+* Login für Profis und Anfänger
+* Je nach Aktivität (z.B. klettern) können bestimmte Gruppen nur von Profis gegründet werden, erst dann können sich auch Anfänger in diesen Gruppen eintragen
+* _Kontakt zu Ranger (nicht umgesetzt)_ 
+* _Neuigkeiten: Gefahren, Wetter, Events(nicht umgesetzt)_
+* _Reisetagebuch mit Bewertungen(nicht umgesetzt)_
 
 ## Szenarien
 
