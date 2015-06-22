@@ -63,7 +63,7 @@ Sie haben gehört, dass es dort sehr viele Kletter-Möglichkeiten gibt, die sie 
 Jedoch sind sie unerfahren in diesem Gebiet und trauen sich nicht alleine Klettern zu gehen. 
 Die beiden erkundigen sich nun ob es möglich ist in einer Gruppe, mit einem erfahrenen Kletterer klettern zu gehen.
 
-Laura (42) möchte gerne ihren nächsten Wanderurlaub planen. Sie besucht den Grand Canyon Nationalpark am 26.06.2015. Da sie noch nie in einem Nationalpark gewandert ist, möchte sie nicht alleine gehen, da sie Angst vor möglichen Gefahren hat und befürchtet sich zu verlaufen.  Um ihren konkreten Vorstellungen gerecht zu werden, wäre ein Suchfilter hilfreich, wo sie nach diesen Kriterien explizit suchen kann.
+Laura (42) möchte gerne ihren nächsten Wanderurlaub planen. Sie besucht den Grand Canyon Nationalpark am 26.06.2015 für eine Woche. Da sie noch nie in einem Nationalpark gewandert ist, möchte sie nicht alleine gehen, da sie Angst vor möglichen Gefahren hat und befürchtet sich zu verlaufen.  Um ihren konkreten Vorstellungen gerecht zu werden, wäre ein Suchfilter hilfreich, wo sie nach diesen Kriterien explizit suchen kann.
 
 _Die Familie Meier befindet sich in einem Nationalpark, als ihr jüngster Sohn plötzlich umknickt und nicht weiter laufen kann._
 _Als Herr Meier auf der Website des Parks nach einer Möglichkeit sucht ärztliche Hilfe oder zumindest einen Ranger zu kontaktieren wird er jedoch nicht fündig._
