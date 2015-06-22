@@ -44,6 +44,7 @@ Außerdem kann der Nutzer aktuelle Events und Gefahren abrufen sowie selbst erst
 ***Interaktionen (Dienstnutzer)***
 
 * Gruppen für gemeinsame Aktivitäten suchen
+* Filtern nach Aktivität, aktuellste zuerst anzeigen, nach bestimmtem Datum, freie Plätze, Schwierigkeitsgrad, Dauer
 * Dienstleistungen buchen/anbieten (klettern, wandern, Kanufahren)
 * Kontakt zu Ranger
 * Neuigkeiten: Gefahren, Wetter, Events
