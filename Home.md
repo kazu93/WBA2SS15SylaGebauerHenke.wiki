@@ -13,6 +13,8 @@ Außerdem kann der Nutzer aktuelle Events und Gefahren abrufen sowie selbst erst
 ### Aufbau der Anwendung 
 
 ***Allgemeine Infos (Dienstanbieter)***
+* Nationalpark
+
 * Anfahrt
 
 * Karte
