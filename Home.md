@@ -1,4 +1,10 @@
-## Gruppen für gemeinsame Aktivitäten in Nationalparks finden
+# Nationalparkentdecker
+
+Die Webanwendung „Nationalparkentdecker“ bietet seinen Nutzern die Möglichkeit Gruppen zu finden und anzuschließen, die gemeinsame Aktivitäten in einem Nationalpark ausführen möchten.  
+Im Mittelpunkt der Anwendung steht ein Filter, der das Auffinden von Gruppen nach den Kriterien Nationalparks in Deutschland, Aktivitäten (z.B. wandern, klettern) und dem Datum, ermöglicht. Zusätzlich gibt es einen weiteren Filter, der ein detaillierteres Suchen ermöglicht. Hierbei können die Suchergebnisse durch Schwierigkeitsgrad, Profi/Ranger geführte Touren und Dauer weiter verfeinert werden. 
+Der Nutzer kann dann zwischen den vorgeschlagenen Gruppen, eine auswählen, der er beitreten möchte. 
+Zusätzlich haben Rangers, Profis und die Parkverwaltungen die Möglichkeit sich einzuloggen und neue Gruppen hinzuzufügen. Somit erhalten sowohl Anfänger einer herausfordernden sportlichen Aktivität, als auch landschaftlich interessierte Besucher eine entsprechende Betreuung und Unterstützung. 
+
 
 #### Problemstellung:
 
@@ -153,5 +159,4 @@ Nun hat sie nun eine passende Gruppe gefunden der sie gerne betreten möchte.
     
     
     
-
 
