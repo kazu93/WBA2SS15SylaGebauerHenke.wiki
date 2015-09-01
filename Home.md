@@ -1,26 +1,31 @@
 # Nationalparkentdecker
 
+## Einleitung
+Die Aufgabe besteht darin ein verteiltes System zu entwickeln mit einem Dienstanbieter (REST-Webservice auf Basis von node.js) und einem Dienstnutzer (Webanwendung bestehend aus node.js-basierten Webserver und Browser).
+Die erste Idee der Gruppe war es eine Anwendung für Freizeitparks zu entwickeln, welche die aktuellen Wartezeiten zu den verschiedenen Attraktionen anzeigt. In dem ersten Gespräch mit den Betreuern gelang die Gruppe über das Thema Freizeitpark jedoch hin zu dem Thema Nationalparks. 
+Es ließen sich schnell viele Ideen sammeln, welche Funktionen eine solche Anwendung anbieten könnte. Dazu zählen die Kontaktaufnahme zum Ranger, Buchung von Unterkünften, Reisetagebuch, Parkinformationen, Wetterbericht, Warnungen vor Gefahren, Mitteilungen zu besonderen Ereignissen und der Zusammenschluss zu Gruppen, die gemeinsame Aktivitäten ausführen möchten. Da die Umsetzung all dieser Ideen zu umfangreich für den Workload wäre, konzentriert sich dieses Projekt auf den letzten Punkt:
+Die Suche von Gruppen, die gemeinsamen Aktivitäten nachgehen möchten. 
+
+## Grundidee
 Die Webanwendung „Nationalparkentdecker“ bietet seinen Nutzern die Möglichkeit Gruppen zu finden und anzuschließen, die gemeinsame Aktivitäten in einem Nationalpark ausführen möchten.  
 Im Mittelpunkt der Anwendung steht ein Filter, der das Auffinden von Gruppen nach den Kriterien Nationalparks in Deutschland, Aktivitäten (z.B. wandern, klettern) und dem Datum, ermöglicht. Zusätzlich gibt es einen weiteren Filter, der ein detaillierteres Suchen ermöglicht. Hierbei können die Suchergebnisse durch Schwierigkeitsgrad, Profi/Ranger geführte Touren und Dauer weiter verfeinert werden. 
 Der Nutzer kann dann zwischen den vorgeschlagenen Gruppen, eine auswählen, der er beitreten möchte. 
 Zusätzlich haben Rangers, Profis und die Parkverwaltungen die Möglichkeit sich einzuloggen und neue Gruppen hinzuzufügen. Somit erhalten sowohl Anfänger einer herausfordernden sportlichen Aktivität, als auch landschaftlich interessierte Besucher eine entsprechende Betreuung und Unterstützung. 
 
 
-#### Problemstellung:
+## Umsetzung
+### Layout
+Das Design der Anwendung soll den User besonders durch das formatfüllende Hintergrundbild emotional ansprechen. Diese zeigt die Landschaft eines Nationalparks in Deutschland.
+Für die Grundanordnung der Seite gab es verschieden Überlegungen. Erste Idee war es die Navigation, wie gewohnt, im oberen Bereich zu platzieren. Da dies jedoch die Hauptfunktion, das Suchen nach Gruppen, nicht verdeutlichen konnte, wurde stattdessen ein erklärender Slogan mittig und unterhalb eine Filterleiste gesetzt. Somit wird der Blick des Nutzers direkt auf das Hauptelement der Anwendung geleitet. 
+Im rechten oberen Teil ist eine Navigation platziert, die die Möglichkeit zum Login, Parkinformationen, Kontakt und Hilfe bietet. Diese tritt jedoch mehr in den Hintergrund, da sie eher Zusatzinformationen erhält.
+Unterhalb des Bildes werden die Filterergebnisse angezeigt, sowie die weiteren Filter, die eine präzisere Auswahl ermöglichen. 
+Passend zum Thema wurde ein grüner Farbton gewählt, der in verschiedenen Elementen und Feldern aufgegriffen wird. So ist z.B. die Überschrift durch einen grünen Balken hinterlegt und die Suchergebnisse sind durch dünne grüne Linien voneinander getrennt.
+Als Schriftart wurde Arial verwendet. Diese serifenlose Schrift eignet sich besonders für die Darstellung am Bildschirm. Nur für das Logo „Nationalparkentdecker“ wurde eine eher verspieltere Schrift gewählt, passend zu den Themen Natur und Entdeckungen.
 
-Die Besucher eines Nationalparks möchten sich über die vielen Aktivitäten die dieser anbietet informieren und diese Nutzen.
-Außerdem möchten sie diese Aktivitäten in Gruppen ausführen.
-Doch woher soll man wissen wer welche Aktivität stattfindet?
 
-#### Ziel:
 
-Die Anwendung soll dem Nutzer zunächst die Möglichkeit bieten sich über alle Aktivitäten die es in Nationalparks gibt zu informieren.
-Anschließend gibt es eine Übersicht über alle Gruppen die die ausgewählte Aktivität ausüben.
-Hierbei werden folgende Kriterien angezeigt: Aktivität, Datum, Dauer, Schwierigkeitsgrad, maximale Mitgliederanzahl, aktuelle Mitgliederanzahl, Nationalpark, Profi in Gruppe.
-Nach diesen Kriterien kann der Nutzer auch die Aktivitäten filtern.
-Gruppen werden hierbei nicht nur vom Admin angelegt, sondern auch von Profis.
-Profis sind spezielle Nutzer, welche vom Admin verifiziert wurden, nachdem sie ihre speziellen Kenntnisse nachgewiesen haben.
-Gruppen werden gekennzeichnet wenn sie einen Profi enthalten.
+
+
 
 #### Aufbau der Anwendung
 
