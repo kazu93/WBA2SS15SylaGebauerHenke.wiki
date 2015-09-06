@@ -125,51 +125,27 @@ Nun hat sie nun eine passende Gruppe gefunden der sie gerne betreten möchte.
 **Post condition** Eintragung war nicht erfolgreich
 
 **End** einer Gruppe beitreten
-
 <table>
 <tr>
     <th> Ressource</th> <th> Methode</th> <th> Semantik</th><th>Content-Type(req)</th><th>Content-Type(res)</th>
     </tr>
     
- <tr> <td>/aktivitaet </td>   <td>get </td> <td>Allgemeine Informationen ueber alle Aktivitaeten abrufen </td> <td>Text/plain </td> <td>Application/json </td>     </tr>
+ <tr> <td>/css/:stylesheetname</td>   <td>get </td> <td>Läd alle Stylesheets</td> <td>Text/plain </td> <td>text</td>     </tr>
     
-<tr> <td>/aktivitaet/:id </td>   <td>get </td> <td>Bestimmte Aktivitaet und allgemeine Informationen abrufen </td> <td>Text/plain </td> <td>Application/json </td> </tr>
+<tr> <td>/pics/:pic</td>   <td>get </td> <td>Läd alle Bilder</td> <td>Text/plain </td> <td>text</td> </tr>
 
-<tr> <td>/gruppen </td>   <td>get </td> <td>Zeigt alle Gruppen der ausgewählten Aktivität an </td> <td>Text/plain </td> <td>Application/json </td>     </tr>
+<tr> <td>/js/:jsname</td>   <td>get </td> <td>Laden aller Javascript-Dateien </td> <td>Text/plain </td> <td>text</td>     </tr>
 
-<tr> <td>/gruppen/:id </td>   <td>get </td> <td>Bestimme Gruppe aufrufen</td> <td>Text/plain </td> <td>Application/json </td>     </tr>
+<tr> <td>/search</td>   <td>get </td> <td>Gruppensuche</td> <td>Application/json</td> <td>Application/json </td>     </tr>
     
-<tr> <td>/gruppen </td>   <td>post </td> <td>Neue Gruppe anlegen </td> <td>Application/json </td> <td>Application/json </td>    </tr>
+<tr> <td>/filter </td>   <td>get </td> <td>Anzeigen der Filterseite </td> <td>text</td> <td>text</td>    </tr>
     
-<tr> <td>/gruppen/:id </td>   <td>delete </td> <td>Gruppe löschen </td> <td>Application/json </td> <td>Application/json </td>     </tr>
+<tr> <td>/new</td>   <td>post </td> <td>Anlegen neuer Gruppe</td> <td>Application/json </td> <td>Application/json </td>     </tr>
     
-    <tr> <td>/gruppen/:id/maxgroesse </td>   <td>get </td> <td>Maximale Gruppengroesse anzeigen </td> <td>text/plain </td> <td>Application/json </td>    </tr>
+    <tr> <td>/new</td>   <td>get </td> <td>Anzeigen der Gruppen anlegen </td> <td>text/plain </td> <td>text</td>    </tr>
     
-    <tr> <td>/gruppen/:id/maxgroesse </td>   <td>post </td> <td>Maximale Grupengroesse festlegen </td> <td>Application/json </td> <td>Application/json </td>     </tr>
-    
-    <tr> <td>/gruppen/:id/aktivitaet </td>   <td>get </td> <td>Abrufen zu welcher Aktivitaet Gruppe gehört </td> <td>text/plain </td> <td>Application/json </td>     </tr>
-    
-    <tr> <td>/gruppen/:id/aktivitaet </td>   <td>post </td> <td>Festlegen zu welcher Aktivitaet Gruppe gehört </td> <td>Application/json </td> <td>Application/json </td>     </tr>
-    
-    <tr> <td>/gruppen/:id/datum </td>   <td>get </td> <td>Datum abrufen </td> <td>text/plain</td> <td>Application/json </td>    </tr>
-    
-    <tr> <td>/gruppen/:id/datum </td>   <td>post</td> <td>Datum hinzufügen </td> <td>Application/json </td> <td>Application/json </td>    </tr>
-    
-    <tr> <td>/gruppen/:id/dauer </td>   <td>get </td> <td>Dauer abrufen </td> <td>text/plain </td> <td>Application/json </td>    </tr>
-    
-    <tr> <td>/gruppen/:id/dauer </td>   <td>post </td> <td>Gruppe löschen </td> <td>Application/json </td> <td>Application/json </td>    </tr>
-    
-    <tr> <td>/gruppen/:id/schwierigkeitsgrad </td>   <td>get </td> <td>Schwierigkeitsgrad abrufen </td> <td> text/plain </td> <td>Application/json </td>    </tr>
-    
-    <tr> <td>/gruppen/:id/schwierigkeitsgrad </td>   <td>post </td> <td>Schwierigkeitsgrad hinzufügen </td> <td>Application/json </td> <td>Application/json </td>    </tr>
-    <tr> <td>/gruppen/:id/manzahl </td>   <td>get </td> <td>Mitgliederanzahl abrufen </td> <td>text/plain </td> <td>Application/json </td>     </tr>
-    <tr> <td>/gruppen/:id/nationalpark </td>   <td>get </td> <td>Nationalpark abrufen </td> <td>text/plain </td> <td>Application/json </td>     </tr>
-    <tr> <td>/gruppen/:id/nationalpark </td>   <td>post </td> <td>Nationalpark hinzufügen </td> <td>Application/json </td> <td>Application/json </td>     </tr>
-    <tr> <td>/gruppen/:id/mitglied </td>   <td>post </td> <td>Gruppe betreten</td> <td>Application/json </td> <td>Application/json </td>     </tr>
-    <tr> <td>/gruppen/:id/mitglied </td>   <td>delete </td> <td>Aus Gruppe austreten </td> <td>Application/json </td> <td>Application/json </td>    </tr>
-    <tr> <td>/gruppen/:id </td>   <td>delete </td> <td>Gruppe löschen </td> <td>Application/json </td> <td>Application/json </td>     </tr>
-</table>
-
+    <tr> <td>/redirectData</td>   <td>get </td> <td>weiterleiten der Daten von Suche zur filterseite </td> <td>text</td> <td>Text </td>     </tr>
+    </table>
 ### Arbeitsmatrix
 
 <table>
