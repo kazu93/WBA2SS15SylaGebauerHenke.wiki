@@ -73,8 +73,8 @@ Asynchronität bedeutet, dass die Daten den Programmfluss nicht blockieren. Die 
 
 #### Szenarien & Use Cases
 
+*Max(20) und Moritz(21) machen Urlaub in der Nähe eines Nationalparks. Sie haben gehört, dass es dort sehr viele Kletter-Möglichkeiten gibt, die sie gerne ausprobieren möchten. Jedoch sind sie unerfahren in diesem Gebiet und trauen sich nicht alleine klettern zu gehen. Die beiden erkundigen sich nun ob es möglich ist in einer Gruppe, mit einem erfahrenen Kletterer klettern zu gehen.
 
-* Max(20) und Moritz(21) machen Urlaub in der Nähe eines Nationalparks. Sie haben gehört, dass es dort sehr viele Kletter-Möglichkeiten gibt, die sie gerne ausprobieren möchten. Jedoch sind sie unerfahren in diesem Gebiet und trauen sich nicht alleine Klettern zu gehen. Die beiden erkundigen sich nun ob es möglich ist in einer Gruppe, mit einem erfahrenen Kletterer klettern zu gehen. 
 
 **Use case** Gruppe nach bestimmten Kriterien filtern
 
@@ -102,10 +102,7 @@ Asynchronität bedeutet, dass die Daten den Programmfluss nicht blockieren. Die 
 
 **End** Gruppe nach bestimmten Kriterien filtern
 
-
-
-* Peter (32) klettert seit seiner Kindheit leidenschaftlich gerne und beherrscht alle Kletter- und Sicherungstechniken. Seine freien Tage verbringt er gerne in Nationalparks und möchte dort gerne sein Wissen an andere Leute weitergeben. Er wünscht sich eine Möglichkeit mit diesen Personen in Kontakt zu treten und ihnen sein Angebot vorzuschlagen.
-
+*Peter (32) klettert seit seiner Kindheit leidenschaftlich gerne und beherrscht alle Kletter- und Sicherungstechniken. Seine freien Tage verbringt er gerne zum Klettern im Nationalpark Sächsische Schweiz und möchte dort gerne sein Wissen an andere Leute weitergeben. Er wünscht sich eine Möglichkeit mit diesen Personen in Kontakt zu treten und ihnen sein Angebot vorzuschlagen. 
 **Use case** Profi legt Gruppe an
 
 **Actor** User (Profi)
@@ -120,10 +117,7 @@ Asynchronität bedeutet, dass die Daten den Programmfluss nicht blockieren. Die 
 **Postcondition** Gruppe wurde nicht freigegeben
 **End** Profi legt Gruppe an
 
-* Lara(42) geht gerne wandern und das am liebsten in Gruppen.
-Am 28.07.2015 besucht sie den Grand Canyon Nationalpark und möchte dort für 3 Stunden wandern.
-Nun hat sie nun eine passende Gruppe gefunden der sie gerne betreten möchte.
-
+*Lara(42) geht gerne wandern und das am liebsten in einer Gruppe. Sie hat sich eine Woche Urlaub genommen, und möchte diese Zeit in der Natur, fernab von dem stressigen Stadtverkehr, verbringen. Also macht fährt sie in die Eifel. Leider hat keine ihrer Freundinnen Zeit sie zu begleiten und nun steht sie vor der Frage, wie sie ein paar Gleichgesinnte finden kann, die mit ihr wandern möchte.
 **Use case** einer Gruppe beitreten
 
 **Actor** User
