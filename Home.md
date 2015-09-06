@@ -65,7 +65,8 @@ Als Schriftart wurde Arial verwendet. Diese serifenlose Schrift eignet sich beso
 Für die Umsetzung wird Bootstrap als Frontend Framework genutzt. Dieses ermöglicht es die Anwendung responsiv und ansehnlich zu gestalten.
 Außerdem wurde ejs (embedded javascript) verwendet, welches das template rendert, sodass innerhalb des templates selbst javascript ausgeführt werden kann.
 
-
+###Asynchrone-Interaktion
+Asynchronität bedeutet, dass die Daten den Programmfluss nicht blockieren. Die Asynchronen Funktionen haben einen call back, welcher dafür sorgt, dass der Code erst nach Ablauf der Funktion ausgeführt wird. In der Anwendung wurden Asynchrone Funktionen zum Beispiel für die Datenbank Funktionen genutzt.
 
 
 #### Szenarien & Use Cases
