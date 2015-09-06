@@ -46,6 +46,13 @@ Für diese Idee wurden schließlich auch Szenarien und passende Use-Cases erstel
 
 
 ## Umsetzung
+
+### Anwendungslogik & Datenhaltung
+Die Anwendungslogik besteht darin, dass User requests an den Client Server gesendet werden und von dort an den Dienst-Server weitergeleitet werden, wo sie verarbeitet werden.
+Anschließend erfolgt die response des Dienst-Servers die der Client-Server entgegen nimmt und zurück an den Browser sendet, welcher die Daten anzeigt.
+Wie vorgegeben entschied man sich für die In-Memory-Datenbank Redis für die Datenhaltung.
+Hier arbeitet man mit hashes, da diese eine Objekt ähnliche Struktur haben und sich so für die Anwendung am besten eignen.
+-Beschreibung der Funktionalität, die aus Zeitmangel nicht umgesetzt werden konnte
 ### Layout
 Das Design der Anwendung soll den User besonders durch das formatfüllende Hintergrundbild emotional ansprechen. Diese zeigt die Landschaft eines Nationalparks in Deutschland.
 Für die Grundanordnung der Seite gab es verschieden Überlegungen. Erste Idee war es die Navigation, wie gewohnt, im oberen Bereich zu platzieren. Da dies jedoch die Hauptfunktion, das Suchen nach Gruppen, nicht verdeutlichen konnte, wurde stattdessen ein erklärender Slogan mittig und unterhalb eine Filterleiste gesetzt. Somit wird der Blick des Nutzers direkt auf das Hauptelement der Anwendung geleitet. 
@@ -54,6 +61,9 @@ Unterhalb des Bildes werden die Filterergebnisse angezeigt, sowie die weiteren F
 Passend zum Thema wurde ein grüner Farbton gewählt, der in verschiedenen Elementen und Feldern aufgegriffen wird. So ist z.B. die Überschrift durch einen grünen Balken hinterlegt und die Suchergebnisse sind durch dünne grüne Linien voneinander getrennt.
 Als Schriftart wurde Arial verwendet. Diese serifenlose Schrift eignet sich besonders für die Darstellung am Bildschirm. Nur für das Logo „Nationalparkentdecker“ wurde eine eher verspieltere Schrift gewählt, passend zu den Themen Natur und Entdeckungen.
 
+### Präsentationslogik
+Für die Umsetzung wird Bootstrap als Frontend Framework genutzt. Dieses ermöglicht es die Anwendung responsiv und ansehnlich zu gestalten.
+Außerdem wurde ejs (embedded javascript) verwendet, welches das template rendert, sodass innerhalb des templates selbst javascript ausgeführt werden kann.
 
 
 
