@@ -40,13 +40,14 @@ Die Auswahl der Nationalparks beschränkt sich dabei auf die 16 Nationalparks in
 Für diese Idee wurden schließlich auch Szenarien und passende Use-Cases erstellt, die dabei helfen zu verdeutlichen was die Anwendung beinhalten muss.
 
 
-## Szenarien
-1. Max(20) und Moritz(21) machen Urlaub in der Nähe eines Nationalparks. Sie haben gehört, dass es dort sehr viele Kletter-Möglichkeiten gibt, die sie gerne ausprobieren möchten. Jedoch sind sie unerfahren in diesem Gebiet und trauen sich nicht alleine klettern zu gehen. Die beiden erkundigen sich nun ob es möglich ist in einer Gruppe, mit einem erfahrenen Kletterer klettern zu gehen.
-2. Peter (32) klettert seit seiner Kindheit leidenschaftlich gerne und beherrscht alle Kletter- und Sicherungstechniken. Seine freien Tage verbringt er gerne zum Klettern im Nationalpark Sächsische Schweiz und möchte dort gerne sein Wissen an andere Leute weitergeben. Er wünscht sich eine Möglichkeit mit diesen Personen in Kontakt zu treten und ihnen sein Angebot vorzuschlagen.
-3. Lara(42) geht gerne wandern und das am liebsten in einer Gruppe. Sie hat sich eine Woche Urlaub genommen, und möchte diese Zeit in der Natur, fernab von dem stressigen Stadtverkehr, verbringen. Also macht fährt sie in die Eifel. Leider hat keine ihrer Freundinnen Zeit sie zu begleiten und nun steht sie vor der Frage, wie sie ein paar Gleichgesinnte finden kann, die mit ihr wandern möchte. 
+
 
 
 ## Umsetzung
+
+###Filter
+ 
+Der Filter stellt die Hauptfunktion der Webanwendung dar. Somit ersetzt er sozusagen die Rolle der Navigation. Die Filterfunktion ist in zwei Stufen aufgeteilt. Zuerst kann der Nutzer in einem groben Filter nach Nationalparks, Aktivitäten und einem Datum filtern. Dann werden ihm Ergebnisse zu Gruppen, die diesen Kriterien entsprechen ausgegeben. In einem feineren Filter kann der Nutzer weiter nach Schwierigkeitsgrad, Dauer und Profi-/Ranger geführten Touren filtern. Daraufhin wird die Ergebnisliste diesen Werten entsprechend korrigiert.
 
 ### Anwendungslogik & Datenhaltung
 Die Anwendungslogik besteht darin, dass User requests an den Client Server gesendet werden und von dort an den Dienst-Server weitergeleitet werden, wo sie verarbeitet werden.
@@ -71,6 +72,7 @@ Asynchronität bedeutet, dass die Daten den Programmfluss nicht blockieren. Die 
 
 
 #### Szenarien & Use Cases
+
 
 * Max(20) und Moritz(21) machen Urlaub in der Nähe eines Nationalparks. Sie haben gehört, dass es dort sehr viele Kletter-Möglichkeiten gibt, die sie gerne ausprobieren möchten. Jedoch sind sie unerfahren in diesem Gebiet und trauen sich nicht alleine Klettern zu gehen. Die beiden erkundigen sich nun ob es möglich ist in einer Gruppe, mit einem erfahrenen Kletterer klettern zu gehen. 
 
