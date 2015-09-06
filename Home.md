@@ -1,16 +1,47 @@
 # Nationalparkentdecker
 
-## Einleitung
-Die Aufgabe besteht darin ein verteiltes System zu entwickeln mit einem Dienstanbieter (REST-Webservice auf Basis von node.js) und einem Dienstnutzer (Webanwendung bestehend aus node.js-basierten Webserver und Browser).
-Die erste Idee der Gruppe war es eine Anwendung für Freizeitparks zu entwickeln, welche die aktuellen Wartezeiten zu den verschiedenen Attraktionen anzeigt. In dem ersten Gespräch mit den Betreuern gelang die Gruppe über das Thema Freizeitpark jedoch hin zu dem Thema Nationalparks. 
-Es ließen sich schnell viele Ideen sammeln, welche Funktionen eine solche Anwendung anbieten könnte. Dazu zählen die Kontaktaufnahme zum Ranger, Buchung von Unterkünften, Reisetagebuch, Parkinformationen, Wetterbericht, Warnungen vor Gefahren, Mitteilungen zu besonderen Ereignissen und der Zusammenschluss zu Gruppen, die gemeinsame Aktivitäten ausführen möchten. Da die Umsetzung all dieser Ideen zu umfangreich für den Workload wäre, konzentriert sich dieses Projekt auf den letzten Punkt:
-Die Suche von Gruppen, die gemeinsamen Aktivitäten nachgehen möchten. 
+Team 35
+Mitglieder: Lukas Syla, Sabine Henke, Lisa Gebauer
 
-## Grundidee
-Die Webanwendung „Nationalparkentdecker“ bietet seinen Nutzern die Möglichkeit Gruppen zu finden und anzuschließen, die gemeinsame Aktivitäten in einem Nationalpark ausführen möchten.  
-Im Mittelpunkt der Anwendung steht ein Filter, der das Auffinden von Gruppen nach den Kriterien Nationalparks in Deutschland, Aktivitäten (z.B. wandern, klettern) und dem Datum, ermöglicht. Zusätzlich gibt es einen weiteren Filter, der ein detaillierteres Suchen ermöglicht. Hierbei können die Suchergebnisse durch Schwierigkeitsgrad, Profi/Ranger geführte Touren und Dauer weiter verfeinert werden. 
-Der Nutzer kann dann zwischen den vorgeschlagenen Gruppen, eine auswählen, der er beitreten möchte. 
-Zusätzlich haben Rangers, Profis und die Parkverwaltungen die Möglichkeit sich einzuloggen und neue Gruppen hinzuzufügen. Somit erhalten sowohl Anfänger einer herausfordernden sportlichen Aktivität, als auch landschaftlich interessierte Besucher eine entsprechende Betreuung und Unterstützung. 
+Web-basierte Anwendungen 2: Verteilte Systeme SoSe 2015
+Prof. Dr.Kristian Fischer
+Betreuer: Raphaela Butz, Robert Gabriel, Benjamin Krumnow
+
+
+## Aufgabenstellung und Grundidee
+Die Aufgabe besteht darin ein verteiltes System zu entwickeln mit einem Dienstanbieter (REST-Webservice auf Basis von node.js) und einem Dienstnutzer (Webanwendung bestehend aus node.js-basierten Webserver und Browser). 
+Die Webanwendung „Nationalparkentdecker“ bietet seinen Nutzern die Möglichkeit Gruppen zu finden und sich diesen anzuschließen, die gemeinsame Aktivitäten in einem Nationalpark Deutschlands ausführen möchten. Über verschiedene Filterkriterien können sie Gruppen finden, die z.B. einem bestimmten Schwierigkeitsgrad entsprechen oder von Ranger/Profis geleitet werden.
+
+
+## Einleitung
+Die erste Idee der Gruppe war es eine Anwendung für Freizeitparks zu entwickeln, welche Informationen und Bewertungen zu den Parks liefern, die von Besuchern verfasst wurden (siehe Exposé). In dem ersten Gespräch mit den Betreuern gelang die Gruppe über das Thema Freizeitpark jedoch hin zu dem Thema Nationalparks. 
+Es ließen sich schnell viele Ideen sammeln, welche Funktionen eine solche Anwendung anbieten könnte. In einem ersten Konzeptentwurf entschied man sich dafür folgende Funktionen einzubringen:
+* Gruppen für gemeinsame Aktivitäten finden
+* Filtern nach Aktivitäten, Nationalpark, Datum, freien Plätzen, Schwierigkeitsgraden, Dauer
+* Dienstleistungen buchen und anbieten (Kletter-, Angelkurse usw)
+* Kontaktaufnahme zum Ranger im Park
+* Buchung von Unterkünften
+* Verfassen vor Reiseberichten
+* Parkinformationen
+* Wettberichte
+* Warnungen vor Gefahren, Mitteilungen von besonderen Ereignissen im Park
+* Separater Login für Profis und Ranger
+
+Als jedoch erste Umsetzungen erfolgen sollten, merkte man schnell, das diese Vorstellungen zu umfangreich für den vorgegebenen Workload sein würden. Deshalb entschied die Gruppe, in Absprache mit den Betreuern, sich dazu auf den Punkt „Gruppensuche für gemeinsame Aktivitäten“ zu fokussieren. 
+
+
+## Konzept
+
+Die Webanwendung „Nationalparkentdecker“ bietet seinen Nutzern die Möglichkeit Gruppen zu finden und sich diesen anzuschließen, die gemeinsame Aktivitäten in einem Nationalpark Deutschlands ausführen möchten. Im Mittelpunkt der Anwendung steht ein Filter, der das Auffinden von Gruppen nach den Kriterien Nationalparks in Deutschland, Aktivitäten (z.B. wandern, klettern) und dem Datum, ermöglicht. Zusätzlich gibt es einen weiteren Filter, der ein detaillierteres Suchen ermöglicht. Hierbei können die Suchergebnisse durch Schwierigkeitsgrad, Profi/Ranger geführte Touren und Dauer weiter verfeinert werden. Der Nutzer kann dann zwischen den vorgeschlagenen Gruppen, eine auswählen, der er beitreten möchte. Zusätzlich haben Rangers und Profis die Möglichkeit sich einzuloggen und neue Gruppen hinzuzufügen. Somit erhalten sowohl Anfänger einer herausfordernden sportlichen Aktivität, als auch landschaftlich interessierte Besucher eine entsprechende Betreuung und Unterstützung. 
+Die Auswahl der Nationalparks beschränkt sich dabei auf die 16 Nationalparks in Deutschland und die dort auszuführenden Aktivitäten.
+
+Für diese Idee wurden schließlich auch Szenarien und passende Use-Cases erstellt, die dabei helfen zu verdeutlichen was die Anwendung beinhalten muss.
+
+
+## Szenarien
+1. Max(20) und Moritz(21) machen Urlaub in der Nähe eines Nationalparks. Sie haben gehört, dass es dort sehr viele Kletter-Möglichkeiten gibt, die sie gerne ausprobieren möchten. Jedoch sind sie unerfahren in diesem Gebiet und trauen sich nicht alleine klettern zu gehen. Die beiden erkundigen sich nun ob es möglich ist in einer Gruppe, mit einem erfahrenen Kletterer klettern zu gehen.
+2. Peter (32) klettert seit seiner Kindheit leidenschaftlich gerne und beherrscht alle Kletter- und Sicherungstechniken. Seine freien Tage verbringt er gerne zum Klettern im Nationalpark Sächsische Schweiz und möchte dort gerne sein Wissen an andere Leute weitergeben. Er wünscht sich eine Möglichkeit mit diesen Personen in Kontakt zu treten und ihnen sein Angebot vorzuschlagen.
+3. Lara(42) geht gerne wandern und das am liebsten in einer Gruppe. Sie hat sich eine Woche Urlaub genommen, und möchte diese Zeit in der Natur, fernab von dem stressigen Stadtverkehr, verbringen. Also macht fährt sie in die Eifel. Leider hat keine ihrer Freundinnen Zeit sie zu begleiten und nun steht sie vor der Frage, wie sie ein paar Gleichgesinnte finden kann, die mit ihr wandern möchte. 
 
 
 ## Umsetzung
@@ -24,27 +55,6 @@ Als Schriftart wurde Arial verwendet. Diese serifenlose Schrift eignet sich beso
 
 
 
-
-
-
-#### Aufbau der Anwendung
-
-**Allgemeine Infos (Dienstanbieter)**
-
-* Aktivitäten
- * Klettern
- * Wandern
- * Angeln
- * Jagen
- * Mountainbiking
- * Kanufahren
- * Reiten
-
-**Interaktion (Dienstnutzer)**
-* Aktivitäten auswählen
-* Filtern nach Datum, Dauer, Schwierigkeitsgrad, maximale Mitgliederanzahl, Nationalpark, Profi in Gruppe
- sich in Gruppen eintragen
-* Gruppe anlegen ( nur Profis)
 
 
 #### Szenarien & Use Cases
@@ -161,6 +171,20 @@ Nun hat sie nun eine passende Gruppe gefunden der sie gerne betreten möchte.
 
     
     </table>
+
+## Anhang
+
+### Exposé Freizeitpark
+Die Anwendung soll angehenden Besuchern eines Freizeitparks, Informationen und Bewertungen über den Park liefern, die von anderen Besuchern verfasst wurden. 
+Der Nutzer kann sich so vor seinem Freizeitparkbesuch genauere Informationen  einholen und erfahren ob der ausgewählte Park auch seinen Ansprüchen genügt. 
+Viele Informationen erhält man zwar schon auf der Seite der Parkbetreiber, jedoch sind dies keine Besuchermeinungen, sondern positive Darstellungen um den Park besonders ansprechend klingen zu lassen.
+Der Dienstanbieter sollte hierbei die allgemeinen Informationen zu den Freizeitparks zur Verfügung stellen wie den Öffnungszeiten, Preise, Anfahrt und Attraktionen.
+Der Dienstnutzer wiederum sollte Kommentare und Bewertungen zu Kriterien wie Anreise, Shows, Attraktionen, Barrierefreiheit, Kinderfreundlichkeit/ Familienfreundlichkeit, Gastronomie, zugehörige Hotels/ Übernachtungsmöglichkeiten im näheren Umfeld, Wartezeiten
+und Preis-Leistungsverhältnis verfassen.
+
+### Exposé Nationalparkentdecker
+Die Webanwendung „Nationalparkentdecker“ bietet seinen Nutzern die Möglichkeit Gruppen zu finden und sich anzuschließen, die gemeinsame Aktivitäten in einem Nationalpark Deutschlands ausführen möchten. Im Mittelpunkt der Anwendung steht ein Filter, der das Auffinden von Gruppen nach den Kriterien Nationalparks in Deutschland, Aktivitäten (z.B. wandern, klettern) und dem Datum, ermöglicht. Zusätzlich gibt es einen weiteren Filter, der ein detaillierteres Suchen ermöglicht. Hierbei können die Suchergebnisse durch Schwierigkeitsgrad, Profi/Ranger geführte Touren und Dauer weiter verfeinert werden. Der Nutzer kann dann zwischen den vorgeschlagenen Gruppen, eine auswählen, der er beitreten möchte. Zusätzlich haben Rangers, Profis und die Parkverwaltungen die Möglichkeit sich einzuloggen und neue Gruppen hinzuzufügen. Somit erhalten sowohl Anfänger einer herausfordernden sportlichen Aktivität, als auch landschaftlich interessierte Besucher eine entsprechende Betreuung und Unterstützung. 
+
     
     
     
