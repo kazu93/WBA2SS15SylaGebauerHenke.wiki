@@ -168,10 +168,48 @@ Nun hat sie nun eine passende Gruppe gefunden der sie gerne betreten möchte.
     <tr> <td>/gruppen/:id/mitglied </td>   <td>post </td> <td>Gruppe betreten</td> <td>Application/json </td> <td>Application/json </td>     </tr>
     <tr> <td>/gruppen/:id/mitglied </td>   <td>delete </td> <td>Aus Gruppe austreten </td> <td>Application/json </td> <td>Application/json </td>    </tr>
     <tr> <td>/gruppen/:id </td>   <td>delete </td> <td>Gruppe löschen </td> <td>Application/json </td> <td>Application/json </td>     </tr>
+</table>
 
+### Arbeitsmatrix
 
-    
-    </table>
+<table>
+<tr> 
+<th> </th>
+<th> Lukas</th>
+<th> Sabine</th>
+<th> Lisa  </th>
+</tr>
+<tr>
+<td> Ideenentwicklung</td>    
+<td>33,3 %</td>
+<td>33,3 %</td>
+<td>33,3 %</td>
+</tr>
+<tr>
+<td>Konzeptausarbeitung</td>    
+<td>33,3 %</td>
+<td>33,3 %</td>
+<td>33,3 %</td>
+</tr>
+<tr>
+<td>Programmierung</td>    
+<td>50%</td>
+<td>25%</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>Dokumentation</td>    
+<td>20%</td>
+<td>40%</td>
+<td>40%</td>
+</tr>
+<tr>
+<td>Präsentation</td>    
+<td>33,3 %</td>
+<td>33,3 %</td>
+<td>33,3 %</td>
+</tr>
+</table>
 
 ## Anhang
 
