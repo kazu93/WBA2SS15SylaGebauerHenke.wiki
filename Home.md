@@ -198,6 +198,9 @@ Nun hat sie nun eine passende Gruppe gefunden der sie gerne betreten möchte.
 </tr>
 </table>
 
+### Fazit
+Rückblickend betrachtet hat die Arbeit und Organisation in der Gruppe gut funktioniert. Zu Beginn des Projekts wurden sehr viele Ideen entwickelt. Jedoch wurde sehr schnell klar, dass eine Umsetzung aller Ideen zu umfangreich für das Projekt werden würde, so dass man sich letztlich nur auf eine Idee fokussierte. Aber auch die Umsetzung dieser Idee erwies sich nicht ganz ohne Hürden. Zuerst wurden Szenarien und Use Cases entwickelt, die sich als besonders hilfreich darstellten um die einzelnen Anwendungsschritte des Nutzers besser nachvollziehen zu können. Auch die Erstellung eines ersten Prototyps der Webanwendung half das Konzept vollständig auszuarbeiten. Damit erwiesen sich auch auf einmal die Ressourcen Aktivitäten und Nationalparks nicht mehr als sinnvoll, da das Hauptelement nun eine Filterleiste darstellte, die verschiedene Kriterien beinhaltete. Somit wurde auch das Konzept des Filterns abgeändert, da es nun einen gröberen und einen feineren Filter gab, was sich auch in der Programmierung als nicht leicht lösbar zeigte. Letztlich ließen sich aber die meisten Schwierigkeiten lösen und die Gruppe ist mit dem Projektverlauf und dem Ergebnis zufrieden.
+
 ## Anhang
 
 ### Exposé Freizeitpark
