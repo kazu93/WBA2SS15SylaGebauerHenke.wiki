@@ -139,6 +139,9 @@ Nun hat sie nun eine passende Gruppe gefunden der sie gerne betreten möchte.
 **Post condition** Eintragung war nicht erfolgreich
 
 **End** einer Gruppe beitreten
+
+##Ressourcen
+
 <table>
 <tr>
     <th> Ressource</th> <th> Methode</th> <th> Semantik</th><th>Content-Type(req)</th><th>Content-Type(res)</th>
