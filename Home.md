@@ -34,6 +34,7 @@ Als jedoch erste Umsetzungen erfolgen sollten, merkte man schnell, das diese Vor
 ## Konzept
 
 Die Webanwendung „Nationalparkentdecker“ bietet seinen Nutzern die Möglichkeit Gruppen zu finden und sich diesen anzuschließen, die gemeinsame Aktivitäten in einem Nationalpark Deutschlands ausführen möchten. Im Mittelpunkt der Anwendung steht ein Filter, der das Auffinden von Gruppen nach den Kriterien Nationalparks in Deutschland, Aktivitäten (z.B. wandern, klettern) und dem Datum, ermöglicht. Zusätzlich gibt es einen weiteren Filter, der ein detaillierteres Suchen ermöglicht. Hierbei können die Suchergebnisse durch Schwierigkeitsgrad, Profi/Ranger geführte Touren und Dauer weiter verfeinert werden. Der Nutzer kann dann zwischen den vorgeschlagenen Gruppen, eine auswählen, der er beitreten möchte. Zusätzlich haben Rangers und Profis die Möglichkeit sich einzuloggen und neue Gruppen hinzuzufügen. Somit erhalten sowohl Anfänger einer herausfordernden sportlichen Aktivität, als auch landschaftlich interessierte Besucher eine entsprechende Betreuung und Unterstützung. 
+Die Anwendung bietet dem Nutzer ein Login. Dieser ist insbesondere wichtig für die Profis, da diese so bestätigen können, dass sie eine Gruppe erstellen dürfen.
 Die Auswahl der Nationalparks beschränkt sich dabei auf die 16 Nationalparks in Deutschland und die dort auszuführenden Aktivitäten.
 
 Für diese Idee wurden schließlich auch Szenarien und passende Use-Cases erstellt, die dabei helfen zu verdeutlichen was die Anwendung beinhalten muss.
