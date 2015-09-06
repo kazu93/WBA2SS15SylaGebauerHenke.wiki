@@ -1,6 +1,7 @@
 # Nationalparkentdecker
 
 Team 35
+
 Mitglieder: Lukas Syla, Sabine Henke, Lisa Gebauer
 
 Web-basierte Anwendungen 2: Verteilte Systeme SoSe 2015
