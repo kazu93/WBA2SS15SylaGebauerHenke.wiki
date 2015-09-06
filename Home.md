@@ -141,7 +141,8 @@ Nun hat sie nun eine passende Gruppe gefunden der sie gerne betreten möchte.
 <tr>
     <th> Ressource</th> <th> Methode</th> <th> Semantik</th><th>Content-Type(req)</th><th>Content-Type(res)</th>
     </tr>
-    
+ <tr> <td>/</td>   <td>get </td> <td>Läd die Index-Datei</td> <td>Text/plain </td> <td>text</td>     </tr>   
+ 
  <tr> <td>/css/:stylesheetname</td>   <td>get </td> <td>Läd alle Stylesheets</td> <td>Text/plain </td> <td>text</td>     </tr>
     
 <tr> <td>/pics/:pic</td>   <td>get </td> <td>Läd alle Bilder</td> <td>Text/plain </td> <td>text</td> </tr>
